@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orientation IA | Prédiction de Filières</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main class="container">
+        <header class="hero">
+            <h1>Orientation <span class="gradient-text">IA</span></h1>
+            <p>Découvrez les filières universitaires où vous avez les meilleures chances de réussite basées sur vos
+                notes.</p>
+        </header>
+
+        <section id="form-section" class="glass-card">
+            <div class="step-indicator">
+                <div class="step active" data-step="1"><span>1</span><label>Seconde</label></div>
+                <div class="step" data-step="2"><span>2</span><label>Première</label></div>
+                <div class="step" data-step="3"><span>3</span><label>Terminale</label></div>
+            </div>
+
+            <form id="prediction-form">
+                <!-- Étape 1: Seconde -->
+                <div class="form-step active" id="step-1">
+                    <h2>Notes de Seconde</h2>
+                    <div class="grid">
+                        <div class="input-group">
+                            <label for="s-frs">Français</label>
+                            <input type="number" id="s-frs" name="seconde.FRS" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="s-ang">Anglais</label>
+                            <input type="number" id="s-ang" name="seconde.ANG" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="s-mat">Maths</label>
+                            <input type="number" id="s-mat" name="seconde.MAT" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="s-pc">Physique-Chimie</label>
+                            <input type="number" id="s-pc" name="seconde.PC" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="s-svt">SVT</label>
+                            <input type="number" id="s-svt" name="seconde.SVT" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="s-hg">Hist-Géo</label>
+                            <input type="number" id="s-hg" name="seconde.HG" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="btn btn-primary next-step">Suivant</button>
+                    </div>
+                </div>
+
+                <!-- Étape 2: Première -->
+                <div class="form-step" id="step-2">
+                    <h2>Notes de Première</h2>
+                    <div class="grid">
+                        <div class="input-group">
+                            <label for="p-frs">Français</label>
+                            <input type="number" id="p-frs" name="premiere.FRS" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="p-ang">Anglais</label>
+                            <input type="number" id="p-ang" name="premiere.ANG" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="p-mat">Maths</label>
+                            <input type="number" id="p-mat" name="premiere.MAT" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="p-pc">Physique-Chimie</label>
+                            <input type="number" id="p-pc" name="premiere.PC" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="p-svt">SVT</label>
+                            <input type="number" id="p-svt" name="premiere.SVT" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="p-hg">Hist-Géo</label>
+                            <input type="number" id="p-hg" name="premiere.HG" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="btn btn-secondary prev-step">Précédent</button>
+                        <button type="button" class="btn btn-primary next-step">Suivant</button>
+                    </div>
+                </div>
+
+                <!-- Étape 3: Terminale -->
+                <div class="form-step" id="step-3">
+                    <h2>Notes de Terminale</h2>
+                    <div class="grid">
+                        <div class="input-group">
+                            <label for="t-frs">Français</label>
+                            <input type="number" id="t-frs" name="terminale.FRS" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="t-ang">Anglais</label>
+                            <input type="number" id="t-ang" name="terminale.ANG" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="t-mat">Maths</label>
+                            <input type="number" id="t-mat" name="terminale.MAT" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="t-pc">Physique-Chimie</label>
+                            <input type="number" id="t-pc" name="terminale.PC" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="t-svt">SVT</label>
+                            <input type="number" id="t-svt" name="terminale.SVT" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                        <div class="input-group">
+                            <label for="t-hg">Hist-Géo</label>
+                            <input type="number" id="t-hg" name="terminale.HG" min="0" max="20" step="0.5" required
+                                placeholder="0-20">
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <button type="button" class="btn btn-secondary prev-step">Précédent</button>
+                        <button type="submit" class="btn btn-success">Lancer la Prédiction</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+        <section id="results-section" class="hidden">
+            <div class="results-header">
+                <h2>Vos Prédictions</h2>
+                <button id="reset-btn" class="btn btn-outline">Nouvelle analyse</button>
+            </div>
+            <div id="results-container" class="results-grid">
+                <!-- Les résultats seront injectés ici -->
+            </div>
+        </section>
+
+        <div id="loader" class="hidden">
+            <div class="spinner"></div>
+            <p>Analyse de votre profil en cours...</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Orientation IA - Système expert basé sur le Machine Learning</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
