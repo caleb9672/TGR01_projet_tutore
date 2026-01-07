@@ -71,6 +71,10 @@ class FilierePredictor:
         features_dict["SEC.SVT.MOY_1_2"] = student.seconde.SVT
         features_dict["SEC.HG.MOY_1_2"] = student.seconde.HG
         
+        # Agrégats Seconde
+        features_dict["SEC.LITT"] = (student.seconde.FRS + student.seconde.ANG + student.seconde.HG) / 3.0
+        features_dict["SEC.SCIENCE"] = (student.seconde.MAT + student.seconde.PC + student.seconde.SVT) / 3.0
+        
         # Notes de Première
         features_dict["PRE.FRS.MOY_1_2"] = student.premiere.FRS
         features_dict["PRE.ANG.MOY_1_2"] = student.premiere.ANG
@@ -79,6 +83,10 @@ class FilierePredictor:
         features_dict["PRE.SVT.MOY_1_2"] = student.premiere.SVT
         features_dict["PRE.HG.MOY_1_2"] = student.premiere.HG
         
+        # Agrégats Première
+        features_dict["PRE.LITT"] = (student.premiere.FRS + student.premiere.ANG + student.premiere.HG) / 3.0
+        features_dict["PRE.SCIENCE"] = (student.premiere.MAT + student.premiere.PC + student.premiere.SVT) / 3.0
+        
         # Notes de Terminale
         features_dict["TER.FRS.MOY_1_2"] = student.terminale.FRS
         features_dict["TER.ANG.MOY_1_2"] = student.terminale.ANG
@@ -86,6 +94,10 @@ class FilierePredictor:
         features_dict["TER.PC.MOY_1_2"] = student.terminale.PC
         features_dict["TER.SVT.MOY_1_2"] = student.terminale.SVT
         features_dict["TER.HG.MOY_1_2"] = student.terminale.HG
+        
+        # Agrégats Terminale
+        features_dict["TER.LITT"] = (student.terminale.FRS + student.terminale.ANG + student.terminale.HG) / 3.0
+        features_dict["TER.SCIENCE"] = (student.terminale.MAT + student.terminale.PC + student.terminale.SVT) / 3.0
         
         return features_dict
     

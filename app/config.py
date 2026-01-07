@@ -46,4 +46,10 @@ FEATURE_ORDER = [
     "TER.SVT.MOY_1_2",
     "TER.HG.MOY_1_2",
     "Parcours_aggr",
+    "SEC.LITT",
+    "SEC.SCIENCE",
+    "PRE.LITT",
+    "PRE.SCIENCE",
+    "TER.LITT",
+    "TER.SCIENCE",
 ]

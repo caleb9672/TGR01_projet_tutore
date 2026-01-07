@@ -45,6 +45,9 @@ class StudentRequest(BaseModel):
         json_schema_extra = {
             "example": {
                 "seconde": {
+                    "FRS": 15.0,
+                    "ANG": 14.5,
+                    "MAT": 16.0,
                     "PC": 14.5,
                     "SVT": 13.0,
                     "HG": 15.0
